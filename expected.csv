@@ -1,0 +1,5 @@
+order,currency,expected,actual,delta,status
+A1,THB,12500,12500,0,match
+B2,USD,1000,900,-100,difference
+C3,THB,0,300,300,unexpected
+D4,THB,90,0,-90,missing

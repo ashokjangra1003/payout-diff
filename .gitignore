@@ -1,0 +1,8 @@
+/payout-diff
+/payout-diff.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/

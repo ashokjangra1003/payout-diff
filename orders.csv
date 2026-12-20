@@ -1,0 +1,5 @@
+event,order,currency,minor
+p1,A1,THB,15000
+r1,A1,THB,-2500
+p2,B2,USD,1000
+p3,D4,THB,90
